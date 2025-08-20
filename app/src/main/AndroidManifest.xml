@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.assignment">
+
+    <!-- Internet permission (needed for APIs) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- (Optional) to check network state for offline sync -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".MainApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AssignmentApp">
+
+        <!-- User List Screen (Launcher) -->
+        <activity android:name=".ui.userlist.UserListActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Add User Screen -->
+        <activity android:name=".ui.adduser.AddUserActivity" />
+
+        <!-- Movie List Screen -->
+        <activity android:name=".ui.movies.MovieListActivity" />
+
+        <!-- Movie Detail Screen -->
+        <activity android:name=".ui.moviedetail.MovieDetailActivity" />
+
+    </application>
+</manifest>
